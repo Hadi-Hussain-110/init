@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #box{
+            background: wheat;
+            height: 300px;
+            width: 300px;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+    <div id="box">
+        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Similique non error illum quibusdam sequi eveniet ducimus repellendus expedita reiciendis facilis totam odit explicabo dolore, cumque saepe labore quod facere neque.</p>
+    </div>
+    <button id="btn">Animation</button>
+
+
+
+
+
+
+
+
+
+    <script src="jquery.js" ></script>
+    <script>
+        $(document).ready(function(){
+         $('#btn').click(function(){
+            $('#box').animate({left:'300px'},3000)
+            $('#box').animate({top:'300px'},3000)
+              $('#box').animate({left:'-6px'},3000)
+                $('#box').animate({top:'-10px'},3000)
+
+
+         })
+        })
+    </script>
+</body>
+</html>
